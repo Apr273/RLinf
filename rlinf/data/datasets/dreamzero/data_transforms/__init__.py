@@ -31,10 +31,14 @@ from rlinf.data.datasets.dreamzero.data_transforms.libero_sim import (
 from rlinf.data.datasets.dreamzero.data_transforms.oxe_droid import (
     OxeDroidDataTransform,
 )
+from rlinf.data.datasets.dreamzero.data_transforms.behavior_r1pro import (
+    BehaviorR1ProDataTransform,
+)
 
 _EMBODIMENT_REGISTRY: dict[str, type[DreamZeroEmbodimentTransform]] = {
     LiberoSimDataTransform.TAG: LiberoSimDataTransform,
     OxeDroidDataTransform.TAG: OxeDroidDataTransform,
+    BehaviorR1ProDataTransform.TAG: BehaviorR1ProDataTransform,
 }
 
 DEFAULT_EMBODIMENT_TAG_MAPPING: dict[str, dict[str, int]] = {

@@ -68,6 +68,14 @@ PRESETS: dict[str, dict[str, Any]] = {
         "use_modality_json": True,
         "default_dataset_root": None,
     },
+    "behavior_r1pro": {
+        "embodiment_tag": "behavior_r1pro",
+        "state_key": "observation.state",
+        "action_key": "action",
+        "video_keys": None,
+        "use_modality_json": True,
+        "default_dataset_root": None,
+    },
     "real_panda_single_arm": {
         "embodiment_tag": "real_panda_single_arm",
         "state_key": "state",
